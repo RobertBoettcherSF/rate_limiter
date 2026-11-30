@@ -2,6 +2,21 @@
 
 A rate limiter package for Ada SPARK that throttles operations (e.g., for sensor sampling).
 
+## Contents
+
+- [Version](#version)
+- [Features](#features)
+- [Design Philosophy](#design-philosophy)
+- [API Reference](#api-reference)
+- [Usage Example](#usage-example)
+- [How It Works](#how-it-works)
+- [Verification](#verification)
+- [Project Structure](#project-structure)
+- [Files](#files)
+- [Building and Testing](#building-and-testing)
+- [License](#license)
+- [Contributing](#contributing)
+
 ## Version
 
 Current version: **0.017**
@@ -165,15 +180,11 @@ gnatprove -P rate_limiter.gpr --level=4
 
 GNU General Public License v3.0 - see [LICENSE](LICENSE) for details.
 
-## Version History
-
-- **0.017**: Counter-based approach with Check/Reset API, fully SPARK-verified
-- **0.016**: Initial counter-based implementation
-- **0.001-0.015**: Time-based attempts (abandoned due to Clock volatility in SPARK)
-
 ## Contributing
 
 Pull requests are welcome. Please ensure:
 1. All SPARK proofs pass (`gnatprove -P rate_limiter.gpr --level=4`)
 2. Version numbers are incremented in file headers
 3. README is updated for API changes
+
+The version history is in [CHANGELOG.md](CHANGELOG.md).
